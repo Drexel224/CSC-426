@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "A user-friendly web calculator and Python GUI source code generator supporting standard operations like +, -, *, /, \\, ^, %, and Clear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
